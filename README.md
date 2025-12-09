@@ -1,0 +1,1 @@
+# dec25-style-stage
